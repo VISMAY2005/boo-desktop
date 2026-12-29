@@ -2,7 +2,7 @@
 
 Boo is an animated Windows companion you can talk to or type to. It can chat, draft emails, help with supported desktop tasks, and spend its idle time reading, drinking coffee, or swinging across your screen.
 
-**[Download Boo Setup 1.4.0 for Windows](https://github.com/VISMAY2005/boo-desktop/releases/latest/download/Boo-Setup-1.4.0.exe)** · 682 MB · [All releases](https://github.com/VISMAY2005/boo-desktop/releases)
+**[Download Boo Setup 1.4.0 for Windows](https://github.com/VISMAY2005/boo-desktop/releases/download/v1.4.0/Boo-Setup-1.4.0.exe)** · 682 MB · [All releases](https://github.com/VISMAY2005/boo-desktop/releases)
 
 ![Boo Setup welcome screen](assets/setup.png)
 
