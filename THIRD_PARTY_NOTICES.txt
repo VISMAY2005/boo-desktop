@@ -1,0 +1,31 @@
+Boo for Windows x64
+===================
+The embedded runtimes are app-local. Python and the Python wheels include their
+own notices under runtime/portable/python and runtime/perception. Electron and
+Chromium notices are beside Boo.exe. CPU inference uses Ollama and llama.cpp.
+Winbot includes code from Opensky by Saad Kamal and contributors (MIT).
+See ../winbot/LICENSE and ../winbot/node_modules/koffi/LICENSE.txt.
+Windows C++ runtime libraries are Microsoft Visual C++ redistributable components.
+
+Model and source information
+-----------------------------
+Ollama      https://github.com/ollama/ollama
+Whisper     https://huggingface.co/Systran/faster-whisper-tiny.en
+            https://huggingface.co/Systran/faster-whisper-base
+Kokoro      https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX
+            The CPU graph is prepared using Boo's tools/prepare_voice.py.
+Piper       https://github.com/OHF-Voice/piper1-gpl
+            Piper TTS 1.9.2 and eSpeak NG are provided under their respective
+            licenses. See runtime/COPYING and the accompanying source archives.
+Amy         https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/amy/low
+
+The following models are obtained from Ollama by the recipient's own computer
+after confirmation. Their weights are not included in this installer.
+Gemma 3     https://ollama.com/library/gemma3:4b
+Terms       https://ai.google.dev/gemma/terms
+Use policy  https://ai.google.dev/gemma/prohibited_use_policy
+Qwen 2.5    https://ollama.com/library/qwen2.5:1.5b
+
+After uninstall, your personal settings in %APPDATA%\Boo and Ollama's shared
+model files remain on this computer. Remove them separately only if you no
+longer need them. Other programs may rely on the same model files.

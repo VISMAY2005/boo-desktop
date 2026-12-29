@@ -1,0 +1,17 @@
+name: Report a Boo bug
+description: Report an installation problem or unexpected app behavior
+body:
+  - type: input
+    id: versions
+    attributes:
+      label: Boo and Windows versions
+      placeholder: Boo 1.4.0, Windows 11 x64
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened?
+      description: Include the steps, what you expected, and any error text. Remove names, credentials, and other personal data.
+    validations:
+      required: true

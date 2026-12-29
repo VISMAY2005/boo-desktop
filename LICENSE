@@ -1,0 +1,17 @@
+Boo Desktop License Notice
+
+The Boo Desktop application, its artwork, and the materials in this release
+repository remain subject to the rights of their respective copyright holders.
+This repository does not grant an open-source license to Boo Desktop.
+
+You may download and run the published installer for personal use. To share
+Boo, link to its GitHub release so recipients can obtain the current installer,
+checksums, and component notices.
+
+Bundled third-party components are governed by their own licenses, and this
+notice does not restrict rights granted under those licenses. See
+THIRD_PARTY_NOTICES.txt, the notices included with the installed application,
+and the source archives attached to the release. Models downloaded by the
+installer are governed by the applicable model terms.
+
+Boo Desktop is provided as is, without warranty to the extent permitted by law.
